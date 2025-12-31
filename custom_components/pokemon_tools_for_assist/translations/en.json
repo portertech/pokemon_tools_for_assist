@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Pokemon Tools for Assist",
+        "description": "Select the Pokemon data sources you want to enable.",
+        "data": {
+          "pokemon_pokedex_enabled": "Enable Pokemon Pokedex",
+          "pokemon_games_enabled": "Enable Pokemon Games"
+        }
+      },
+      "pokemon_pokedex": {
+        "title": "Configure Pokemon Pokedex",
+        "description": "Configure Pokemon Pokedex search settings.",
+        "data": {
+          "pokemon_pokedex_num_results": "Number of Results"
+        }
+      },
+      "pokemon_games": {
+        "title": "Configure Pokemon Games",
+        "description": "Configure Pokemon video game search settings.",
+        "data": {
+          "pokemon_games_num_results": "Number of Results"
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one instance of Pokemon Tools for Assist is allowed"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pokemon Tools for Assist Options",
+        "description": "{current_services}\n\nConfigure which Pokemon data sources to enable.",
+        "data": {
+          "pokemon_pokedex_enabled": "Enable Pokemon Pokedex",
+          "pokemon_games_enabled": "Enable Pokemon Games"
+        }
+      },
+      "pokemon_pokedex": {
+        "title": "Configure Pokemon Pokedex",
+        "description": "Configure Pokemon Pokedex search settings.",
+        "data": {
+          "pokemon_pokedex_num_results": "Number of Results"
+        }
+      },
+      "pokemon_games": {
+        "title": "Configure Pokemon Games",
+        "description": "Configure Pokemon video game search settings.",
+        "data": {
+          "pokemon_games_num_results": "Number of Results"
+        }
+      }
+    }
+  }
+}

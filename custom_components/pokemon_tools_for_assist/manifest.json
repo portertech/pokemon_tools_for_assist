@@ -1,0 +1,19 @@
+{
+  "domain": "pokemon_tools_for_assist",
+  "name": "Pokemon Tools for Assist",
+  "after_dependencies": [],
+  "codeowners": [
+    "@portertech"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/portertech/pokemon_tools_for_assist",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/portertech/pokemon_tools_for_assist/issues",
+  "loggers": [
+    "custom_components.pokemon_tools_for_assist"
+  ],
+  "requirements": ["beautifulsoup4>=4.12.0,<5.0.0"],
+  "version": "1.0.0"
+}
